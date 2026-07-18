@@ -1,7 +1,7 @@
 { pkgs, ... }:
 {
   imports = [
-    ./nixvim
+    ./neovim
     ./yazi
     ./aerc.nix
     ./eza.nix

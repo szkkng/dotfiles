@@ -1,4 +1,0 @@
-{ ... }:
-{
-  plugins.lspconfig.enable = true;
-}
