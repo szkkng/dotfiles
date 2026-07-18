@@ -34,7 +34,7 @@
       bind k select-pane -U
       bind l select-pane -R
 
-      # bind g display-popup -d "#{pane_current_path}" -w 90% -h 90% -E "lazygit"
+      bind g display-popup -d "#{pane_current_path}" -w 90% -h 90% -E "lazygit"
 
       # Kanagawa Paper Ink
       # https://github.com/thesimonho/kanagawa-paper.nvim/blob/ecf19801a2673054c19421d82b766f7641688320/palette_colors.md
