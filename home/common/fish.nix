@@ -73,6 +73,7 @@
     shellAbbrs = {
       zb = "zig build";
       zbr = "zig build run";
+      zbt = "zig build test";
     };
   };
 }
