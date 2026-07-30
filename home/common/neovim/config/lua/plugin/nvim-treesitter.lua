@@ -18,6 +18,7 @@ return {
       "tsx",
       "nix",
       "zig",
+      "rust",
     }
 
     require("nvim-treesitter").install(parsers)

@@ -14,6 +14,7 @@ vim.lsp.enable({
   "hls",
   "copilot",
   "zls",
+  "rust_analyzer",
 })
 
 vim.lsp.config["clangd"] = {
