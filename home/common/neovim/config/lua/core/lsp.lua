@@ -12,7 +12,6 @@ vim.lsp.enable({
   "neocmake",
   "nixd",
   "hls",
-  "copilot",
   "zls",
   "rust_analyzer",
 })
