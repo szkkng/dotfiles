@@ -12,9 +12,6 @@
     viAlias = true;
     vimAlias = true;
     package = inputs.neovim-nightly-overlay.packages.${pkgs.stdenv.hostPlatform.system}.default;
-    withNodeJs = true;
-    withRuby = false;
-    withPython3 = false;
     extraPackages = with pkgs; [
       gcc
       cmake
