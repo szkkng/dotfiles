@@ -6,52 +6,198 @@ return {
   opts = {
     textobjects = {
       select = {
-        enable = true,
         lookahead = true,
-        keymaps = {
-          ["af"] = "@function.outer",
-          ["if"] = "@function.inner",
-          ["ac"] = "@class.outer",
-          ["ic"] = "@class.inner",
-          ["ai"] = "@conditional.outer",
-          ["ii"] = "@conditional.inner",
-          ["al"] = "@loop.outer",
-          ["il"] = "@loop.inner",
-        },
-      },
-      swap = {
-        enable = true,
-        swap_next = {
-          ["<leader>sn"] = "@parameter.inner",
-        },
-        swap_previous = {
-          ["<leader>sp"] = "@parameter.inner",
-        },
       },
       move = {
-        enable = true,
         set_jumps = true,
-        goto_next_start = {
-          ["]f"] = "@function.outer",
-          ["]i"] = "@conditional.outer",
-          ["]l"] = "@loop.outer",
-        },
-        goto_next_end = {
-          ["]F"] = "@function.outer",
-          ["]I"] = "@conditional.outer",
-          ["]L"] = "@loop.outer",
-        },
-        goto_previous_start = {
-          ["[f"] = "@function.outer",
-          ["[i"] = "@conditional.outer",
-          ["[l"] = "@loop.outer",
-        },
-        goto_previous_end = {
-          ["[F"] = "@function.outer",
-          ["[I"] = "@conditional.outer",
-          ["[L"] = "@loop.outer",
-        },
       },
+    },
+  },
+  keys = {
+    -- select
+    {
+      "ac",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@class.outer", "textobjects")
+      end,
+    },
+    {
+      "ic",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@class.inner", "textobjects")
+      end,
+    },
+    {
+      "af",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@function.outer", "textobjects")
+      end,
+    },
+    {
+      "if",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@function.inner", "textobjects")
+      end,
+    },
+    {
+      "ac",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@class.outer", "textobjects")
+      end,
+    },
+    {
+      "ic",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@class.inner", "textobjects")
+      end,
+    },
+    {
+      "ai",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@conditional.outer", "textobjects")
+      end,
+    },
+    {
+      "ii",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@conditional.inner", "textobjects")
+      end,
+    },
+    {
+      "al",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@loop.outer", "textobjects")
+      end,
+    },
+    {
+      "il",
+      mode = { "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.select").select_textobject("@loop.inner", "textobjects")
+      end,
+    },
+    -- swap
+    {
+      "<leader>sn",
+      mode = { "n" },
+      function()
+        require("nvim-treesitter-textobjects.swap").swap_next("@parameter.inner")
+      end,
+    },
+    {
+      "<leader>sp",
+      mode = { "n" },
+      function()
+        require("nvim-treesitter-textobjects.swap").swap_previous("@parameter.outer")
+      end,
+    },
+    -- move
+    {
+      "]]",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_next_start("@class.outer", "textobjects")
+      end,
+    },
+    {
+      "]f",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_next_start("@function.outer", "textobjects")
+      end,
+    },
+    {
+      "]i",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_next_start("@conditional.outer", "textobjects")
+      end,
+    },
+    {
+      "]l",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_next_start("@loop.outer", "textobjects")
+      end,
+    },
+    {
+      "]F",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_next_end("@function.outer", "textobjects")
+      end,
+    },
+    {
+      "]I",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_next_end("@conditional.outer", "textobjects")
+      end,
+    },
+    {
+      "]L",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_next_end("@loop.outer", "textobjects")
+      end,
+    },
+    {
+      "[[",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_previous_start("@class.outer", "textobjects")
+      end,
+    },
+    {
+      "[f",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_previous_start("@function.outer", "textobjects")
+      end,
+    },
+    {
+      "[i",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_previous_start("@conditional.outer", "textobjects")
+      end,
+    },
+    {
+      "[l",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_previous_start("@loop.outer", "textobjects")
+      end,
+    },
+    {
+      "[F",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_previous_end("@function.outer", "textobjects")
+      end,
+    },
+    {
+      "[I",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_previous_end("@conditional.outer", "textobjects")
+      end,
+    },
+    {
+      "[L",
+      mode = { "n", "x", "o" },
+      function()
+        require("nvim-treesitter-textobjects.move").goto_previous_end("@loop.outer", "textobjects")
+      end,
     },
   },
 }
