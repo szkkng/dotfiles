@@ -23,5 +23,6 @@
     nixd
     nixfmt
     _1password-cli
+    forgejo-cli
   ];
 }
