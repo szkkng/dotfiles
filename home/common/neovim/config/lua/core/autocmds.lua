@@ -19,10 +19,3 @@ vim.api.nvim_create_autocmd({ "VimResized" }, {
     vim.cmd("tabnext " .. current_tab)
   end,
 })
-
-vim.api.nvim_create_autocmd({ "BufWritePost" }, {
-  group = augroup("try_lint"),
-  callback = function()
-    require("lint").try_lint()
-  end,
-})
