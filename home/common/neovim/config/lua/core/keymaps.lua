@@ -6,9 +6,6 @@ keymap("n", "<leader>x", "<cmd>noh<CR>")
 keymap("n", "<leader>,", "<cmd>w<CR>")
 keymap("n", "<C-S>", ":%s/")
 
-keymap("n", "-", "<C-x>")
-keymap("n", "+", "<C-a>")
-
 -- better indenting
 keymap("v", "<", "<gv")
 keymap("v", ">", ">gv")
@@ -27,10 +24,6 @@ keymap("n", "<leader>wj", "<C-w>j")
 keymap("n", "<leader>wH", "<C-w>H")
 keymap("n", "<leader>wL", "<C-w>L")
 keymap("n", "<leader>wq", "<cmd>confirm q<CR>")
-keymap("n", "<M-C-Up>", "<cmd>resize +2<CR>")
-keymap("n", "<M-C-Down>", "<cmd>resize -2<CR>")
-keymap("n", "<M-C-Left>", "<cmd>vertical resize -2<CR>")
-keymap("n", "<M-C-Right>", "<cmd>vertical resize +2<CR>")
 
 -- lazy
 keymap("n", "<leader>L", "<cmd>Lazy<CR>")
