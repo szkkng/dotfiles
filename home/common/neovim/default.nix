@@ -15,6 +15,7 @@
     withPython3 = false;
     package = inputs.neovim-nightly-overlay.packages.${pkgs.stdenv.hostPlatform.system}.default;
     extraPackages = with pkgs; [
+      cargo
       gcc
       cmake
       gnumake
