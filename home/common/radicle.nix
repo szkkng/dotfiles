@@ -1,6 +1,0 @@
-{ ... }:
-{
-  programs.radicle = {
-    enable = true;
-  };
-}
