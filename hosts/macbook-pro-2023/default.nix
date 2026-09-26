@@ -36,6 +36,12 @@
       autoUpdate = true;
       upgrade = true;
     };
+    taps = [
+      "planetscale/tap"
+    ];
+    brews = [
+      "pscale"
+    ];
     casks = [
       "1password"
       "ableton-live-suite"
