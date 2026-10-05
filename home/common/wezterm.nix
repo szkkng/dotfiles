@@ -23,7 +23,6 @@ in
           color_scheme = "Kanagawa Paper Ink",
           font = wezterm.font("JetbrainsMono Nerd Font"),
           font_size = 14,
-          line_height = 1.2,
           enable_tab_bar = false,
 
           adjust_window_size_when_changing_font_size = false,
