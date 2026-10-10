@@ -48,6 +48,7 @@
       "bitwig-studio"
       "brave-browser"
       "chatgpt"
+      "cloudflare-warp"
       "cycling74-max"
       "discord"
       "fastmail"
