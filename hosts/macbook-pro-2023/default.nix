@@ -43,13 +43,11 @@
       "brave-browser"
       "chatgpt"
       "cloudflare-warp"
-      "cycling74-max"
       "discord"
       "fastmail"
       "font-jetbrains-mono"
       "font-jetbrains-mono-nerd-font"
       "karabiner-elements"
-      "keycastr"
       "obsidian"
       "reaper"
       "raycast"
@@ -61,7 +59,6 @@
       "Magnet" = 441258766;
       "Spark" = 1176895641;
       "Klack" = 6446206067;
-      "iMovie" = 408981434;
     };
   };
 
