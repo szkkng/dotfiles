@@ -2,7 +2,6 @@
   config,
   pkgs,
   inputs,
-  lib,
   ...
 }:
 {
@@ -13,6 +12,7 @@
     vimAlias = true;
     withRuby = false;
     withPython3 = false;
+    sideloadInitLua = true;
     package = inputs.neovim-nightly-overlay.packages.${pkgs.stdenv.hostPlatform.system}.default;
     extraPackages = with pkgs; [
       cargo
@@ -30,6 +30,5 @@
       source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/dotfiles/home/common/neovim/config";
       recursive = true;
     };
-    "nvim/init.lua".enable = lib.mkForce false;
   };
 }

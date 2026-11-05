@@ -4,6 +4,7 @@
     ./neovim
     ./yazi
     ./aerc.nix
+    ./catppuccin.nix
     ./eza.nix
     ./fd.nix
     ./fzf.nix
