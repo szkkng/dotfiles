@@ -42,6 +42,7 @@
       "bitwig-studio"
       "brave-browser"
       "chatgpt"
+      "claude-code"
       "cloudflare-warp"
       "discord"
       "fastmail"
