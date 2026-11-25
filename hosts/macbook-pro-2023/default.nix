@@ -46,6 +46,7 @@
       "cloudflare-warp"
       "discord"
       "fastmail"
+      "fl-studio"
       "font-jetbrains-mono"
       "font-jetbrains-mono-nerd-font"
       "karabiner-elements"
